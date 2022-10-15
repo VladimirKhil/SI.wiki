@@ -27,7 +27,7 @@
 | Тип сообщения | Аргументы | Значение |
 | ------------- | ------------- | ------------- |
 | APELLATION_ENABLES | +/- | Are appellations enabled in the game |
-| ATOM | atomType, [atomText]|[URI, atomUri] | Current question fragment. Atom type could be **text**, **partialText**, **oral**, **image**, **voice**, **video** and **html**. The second argument is text for text/partialText/oral types and URI for other types |
+| ATOM | atomType, [atomText]&#124;[URI, atomUri] | Current question fragment. Atom type could be **text**, **partialText**, **oral**, **image**, **voice**, **video** and **html**. The second argument is text for text/partialText/oral types and URI for other types |
 | ATOM_HINT | text | Additional text that should be displayed over current atom content and disappear after some time |
 | ATOM_SECOND | atomType, URI, atomUri | Дополнительный звуковой фрагмент при наличии основного беззвучного фрагмента текущего вопроса |
 | BUTTON_BLOCKING_TIME | time | Time in seconds for blocking game button after press |
