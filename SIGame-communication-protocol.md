@@ -26,11 +26,16 @@
 
 | Тип сообщения | Аргументы | Значение |
 | ------------- | ------------- | ------------- |
+| APELLATION_ENABLES | +/- | Are appellations enabled in the game |
+| ATOM | atomType, [atomText]|[URI, atomUri] | Current question fragment. Atom type could be **text**, **partialText**, **oral**, **image**, **voice**, **video** and **html**. The second argument is text for text/partialText/oral types and URI for other types |
+| ATOM_HINT | text | Additional text that should be displayed over current atom content and disappear after some time |
+| ATOM_SECOND | atomType, URI, atomUri | Дополнительный звуковой фрагмент при наличии основного беззвучного фрагмента текущего вопроса |
+| BUTTON_BLOCKING_TIME | time | Time in seconds for blocking game button after press |
+| CONFIG | (сложный набор параметров) | Изменился состав участников игры |
 | CONNECTED | role, index, name, sex  | К игре подключился новый участник с именем name, полом sex (m или f), с ролью role и индексом index (индекс имеет смысл только для роли игрока) |
 | DISCONNECT | - | Соединение с хостом игры разорвалось |
 | DISCONNECTED | name | Участник с именем name отключился от игры |
 | INFO2 | (сложный набор параметров) | Поступила полная информация о текущей игре |
-| CONFIG | (сложный набор параметров) | Изменился состав участников игры |
 | READINGSPEED | readingSpeed | Скорость чтения вопроса будет равна readingSpeed символов в секунду |
 | PACKAGEID | packageId | Идентификатор текущего пакета |
 | PACKAGELOGO | packageLogoUri | Адрес логотипа текущего пакета |
@@ -43,6 +48,7 @@
 | STAGE | stageType, name | Переход игры в стадию stageType (с именем name для стадии раунда) |
 | TIMER | (сложный набор параметров) | Изменение режима работы игровых таймеров |
 | GAMETHEMES | gameTheme | Темы игры |
+| ROUNDCONTENT | uri[] | List of media URIs that could be preloaded for the game round |
 | ROUNDTHEMES | print, roundThemes[] | Темы раунда и указании о том, следует ли печатать темы раунда |
 | THEME | themeName | Текущая тема игры (для упрощённой версии игры) |
 | QUESTION | price | Текущяа стоимость вопроса (для упрощённой версии игры) |
@@ -51,8 +57,6 @@
 | CHOICE | themeIndex, questionIndex | Выбран вопрос questionIndex в теме themeIndex |
 | QTYPE | questionType | Тип текущего вопроса |
 | TEXTSHAPE | text | Форма текущего вопроса (для вопросов, выводимых частично). Эта информация позволяет корректно отрендерить вопрос по мере его появляения на экране |
-| ATOM | atomType, [atomText]|[URI, atomUri] | Фрагмент текущего вопроса (тип, текст для текстовых вопросов и адрес ресурса для остальных вопросов) |
-| ATOM_SECOND | atomType, URI, atomUri | Дополнительный звуковой фрагмент при наличии основного беззвучного фрагмента текущего вопроса |
 | RIGHTANSWER | _, answer | Правильный ответе на текущий вопрос |
 | RESUME | - | Команда продолжить показ текущего мультимедиа-фрагмента вопроса после остановки |
 | TRY | [NF] | Можно нажимать на кнопку для ответа на вопрос. Параметр NF разрешает не показывать рамку при этом |
@@ -86,9 +90,8 @@
 | CATCOST | min, max, step | Нужно сделать ставку на вопросе с секретом (от min до max с шагом step) |
 | STAKE | nominal, stake, pass, allIn, min | Нужно сделать ставку (можно поставить номинал, ставку с суммой от min и выше, пас или ва-банк) |
 | FINALSTAKE | - | Нужно сделать ставку в финале |
-| ISRIGHT | answer, right[] | Нужно определить правильность ответа answer при данных правильных ответах. Неправильные версии приходят отдельно |
-| WRONG | wrong[] | Неправильные версии для ISRIGHT (TODO: желательно объединить с ISRIGHT в одно сообщение) |
 | REPORT | report | Можно отправить отчёт об игре |
+| VALIDATION | name, answer, isRight, rightCount, right[], wrong[] | Asks for validation of answer **answer** of person **name** which is considered to be **isRight**. Right and wrong versions for current question are provided |
 
 ## Сообщения для ведущего
 
@@ -97,7 +100,6 @@
 | CANCEL | - | Отмена ожидания решения |
 | FIRST | playerFlag[] | Нужно выбрать игрока для выбора вопроса (допускается выбирать из игроков, помеченных флагом '+') |
 | FIRSTSTAKE | playerFlag[] | Нужно выбрать игрока для ставки (допускается выбирать из игроков, помеченных флагом '+') |
-| ISRIGHT | answer, right[] | Нужно определить правильность ответа answer при данных правильных ответах. Неправильные версии приходят отдельно |
-| WRONG | wrong[] | Неправильные версии для ISRIGHT (TODO: желательно объединить с ISRIGHT в одно сообщение) |
 | FIRSTDELETE | playerFlag[] | Нужно выбрать игрока для удаления темы (допускается выбирать из игроков, помеченных флагом '+') |
 | HINT | hint | Подсказка |
+| VALIDATION | name, answer, isRight, rightCount, right[], wrong[] | Asks for validation of answer **answer** of person **name** which is considered to be **isRight**. Right and wrong versions for current question are provided |
