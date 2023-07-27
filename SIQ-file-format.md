@@ -43,40 +43,30 @@ Also package entry could contain tags entry (**tags**), where each element (**ta
 
 Question entry contains type description (**type**), scenario (**scenario**), right (**right**) and wrong (**wrong**) answers.
 
-Тип вопроса обозначается именем, которое может быть одним из стандартных, либо произвольным текстом (собственным типом), и имеет набор параметров. Спецификация типов вопроса находится [здесь](http://vladimirkhil.com/si/qtypes).
+Question type is defined by a well-known or a custom name. It has a set of parameters specific for each type. Well-known question types are defined [here](http://vladimirkhil.com/si/qtypes).
 
-Сценарий содержит некоторое количество атомов (**atom**). Атом - это единица проигрывания вопроса, имеющая тип и время проигрывания (необязательный параметр). Имеется также специальный тип атома - **marker**, который означает, что все атомы, следующие после него, относятся к ответу, а не к вопросу. При помощи такого маркера описываются сложные (нетекстовые) ответы.
+Question scenario contains one or several atoms (**atom**). An atom is the minimal fragment of question play, which has a type and (optional) duration. There is also an atom of the special type **marker** which denotes that all atoms after it belong to answer and not the question body. With such a market it is possible to escribe complex answers.
 
-Атомы типа **image**, **voice** и **video** могут содержат либо внутреннюю ссылку на соответствующий файл изображения, аудио и видео соответственно (такая ссылка начинается с символа **@**, за которым следует имя файла), либо ссылку на внешний файл (при отсутствии @ в начале).
+Atoms of types **image**, **voice** and **video** could contain either internal link to a file inside a package (such links texts start with **@** followed by a file name) or the link to an external file.
 
-## Формат файла authors.xml
+## authors.xml file format
 
-Содержит набор записей **Author** с полями:
+File contains entries of type **Author** with fields:
 
-* **id**: уникальный идентификатор автора (Guid). Используется для ссылок на автора
-* **Name**: имя
-* **SecondName**: отчество
-* **Surname**: фамилия
-* **Country**: страна
-* **City**: город
+* **id**: unique author identifier (Guid)
+* **Name**: author name
+* **SecondName**: author second name
+* **Surname**: author surname
+* **Country**: author country
+* **City**: author city
 
-## Формат файла sources.xml
+## sources.xml file format
 
-Содержит набор записей **Source** с полями:
+File contains entries of type **Source** with fields:
 
-* **id**: уникальный идентификатор источника (Guid). Используется для ссылок на источник
-* **Author**: автор
-* **Title**: название
-* **Year**: год издания/записи/выпуска
-* **Publish**: издательство/кинокомпания
-* **City**: город издания
-
-## Недостатки нынешнего формата
-
-1. Формат XML плохо подходит для браузерной части. В настоящее время контент удобнее представлять в JSON-формате, благодаря чему можно будет легко работать с пакетами на стороне JavaScript. Но при таком количестве уже написанных пакетов сложновато перейти на JSON. Можно сохранять одновременно content.xml и content.json, благо они небольшие.
-2. Хранить авторов и источников на уровне пакета, без использования сторонних файлов.
-3. Названия scenario и atom не очень удачные. Лучше использовать body и fragment.
-4. Ненормализованные ссылки (с символом @). Лучше представлять их в виде объекта, который можно иметь простое значение (value), значение-ссылку (link) и значение-ссылку с значением-уточнением (link + anchor).
-5. Больше умолчаний для элементов, чтобы не хранить пустые теги.
-6. Сложный формат стоимости Обобщённого вопроса с секретом.
-7. Маркер ответа выглядит как костыль. Возможно, стоит разделить сценарий на части вопроса и ответа.
+* **id**: unique source identifier (Guid)
+* **Author**: source author
+* **Title**: source title
+* **Year**: source publish (record) year
+* **Publish**: source publisher (company)
+* **City**: source publisher city
