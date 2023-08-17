@@ -1,6 +1,6 @@
 File of .siq format represents a SIGame questions package. It is actually a zip-archive with files containing questions and embedded multimedia content.
 
-File name inside archive may be encoding in URI-forma (for example, file _Снимок6.PNG_ can be stored _%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA6.PNG_). This encoding is applied for backward compatibility and it is not mandatory.
+File names inside archive may be encoded in URI-format (for example, file _Снимок6.PNG_ can be stored _%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA6.PNG_). This encoding is applied for backward compatibility and it is not mandatory.
 
 ## Folder and file structure inside archive
 
