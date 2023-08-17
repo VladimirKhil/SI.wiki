@@ -15,7 +15,7 @@ File names inside archive may be encoded in URI-format (for example, file _Сн�
 
 ## content.xml file format
 
-See [XSD schema](https://github.com/VladimirKhil/SI/blob/master/ygpackage3.1.xsd) for full information.
+See [XSD schema](https://github.com/VladimirKhil/SI/blob/master/assets/siq_5.xsd) for full information.
 
 Common file structure if the hierarchy of Package **(package)** - Round **(round)** - Theme **(theme)** - Question **(question)**, where each top-level element could contain arbitrary amount of low-level elements. Each item could contain some information (tag **info**) containing authors (**authors**), sources (**sources**) and comments (**comments**) info. Authors and sources are inherited in hierarchy so, for example, if round does not contain authors information, package-level authors are considered to be the authors of this round.
 
