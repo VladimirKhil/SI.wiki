@@ -17,7 +17,7 @@ File names inside archive may be encoded in URI-format (for example, file _Сн�
 
 See [XSD schema](https://github.com/VladimirKhil/SI/blob/master/assets/siq_5.xsd) for full information.
 
-Common file structure if the hierarchy of Package **(package)** - Round **(round)** - Theme **(theme)** - Question **(question)**, where each top-level element could contain arbitrary amount of low-level elements. Each item could contain some information (tag **info**) containing authors (**authors**), sources (**sources**) and comments (**comments**) info. Authors and sources are inherited in hierarchy so, for example, if round does not contain authors information, package-level authors are considered to be the authors of this round.
+Common file structure if the hierarchy of Package **(package)** - Round **(round)** - Theme **(theme)** - Question **(question)**, where each top-level element could contain arbitrary amount of low-level elements. Each item could contain some information (tag **info**) containing authors (**authors**), sources (**sources**), comments (**comments**) and showman comments (**showmanComments**) info. Authors and sources are inherited in hierarchy so, for example, if round does not contain authors information, package-level authors are considered to be the authors of this round.
 
 Each author and source could be represented as common text or as a link to an entry in files authors.xml/sources.xml. A link starts with symbol **@** followed by item id.
 
@@ -41,7 +41,11 @@ Package item contains following additional attributes:
 
 Also package entry could contain tags entry (**tags**), where each element (**tag**) describe some package theme ("Cinema", "Games", "Books" etc).
 
+Package entry could contain **global** tag having globally defined authors and sources (this is the replacement for **authors.xml** and **sources.xml** files).
+
 Question entry contains type description (**type**), parameters (**params**), right (**right**) and wrong (**wrong**) answers.
+
+**script** entry could appear in question too but it is reserved for very complex scenarios in the future.
 
 Question type is defined by a well-known or a custom name. Well-known question types are defined [here](http://vladimirkhil.com/si/qtypes).
 
