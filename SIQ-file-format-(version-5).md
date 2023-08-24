@@ -43,7 +43,7 @@ Also package entry could contain tags entry (**tags**), where each element (**ta
 
 Package entry could contain **global** tag having globally defined authors and sources (this is the replacement for **authors.xml** and **sources.xml** files).
 
-Question entry contains type description (**type**), parameters (**params**), right (**right**) and wrong (**wrong**) answers.
+Question entry contains type description (**type** attribute), parameters (**params**), right (**right**) and wrong (**wrong**) answers.
 
 **script** entry could appear in question too but it is reserved for very complex scenarios in the future.
 
