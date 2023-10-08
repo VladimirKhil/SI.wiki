@@ -26,6 +26,8 @@
 | atoms before answer marker | question parameter item | 
 | atoms after answer marker | answer parameter item |
 
+* answer marker is removed
+
 * atoms are converted to items
 
 | Old value | New value |
