@@ -16,7 +16,7 @@ See [XSD schema](https://github.com/VladimirKhil/SI/blob/master/assets/siq_5.xsd
 
 Common file structure if the hierarchy of Package **(package)** - Round **(round)** - Theme **(theme)** - Question **(question)**, where each top-level element could contain arbitrary amount of low-level elements. Each item could contain some information (tag **info**) containing authors (**authors**), sources (**sources**), comments (**comments**) and showman comments (**showmanComments**) info. Authors and sources are inherited in hierarchy so, for example, if round does not contain authors information, package-level authors are considered to be the authors of this round.
 
-Each author and source could be represented as common text or as a link to an entry in **GlobalData** authors and sources. A link starts with symbol **@** followed by item id.
+Each author and source could be represented as common text or as a link to an entry in **global** authors and sources. A link starts with symbol **@** followed by item id.
 
 Example: `<author>@ae9f7eb2-6091-4b34-97a1-0f74ad193d57</author>`
 
@@ -38,7 +38,7 @@ Package item contains following additional attributes:
 
 Also package entry could contain tags entry (**tags**), where each element (**tag**) describe some package theme ("Cinema", "Games", "Books" etc).
 
-Package entry could contain **global** tag having globally defined authors and sources (this is the replacement for **authors.xml** and **sources.xml** files).
+Package entry could contain **global** tag having globally defined authors and sources (this is the replacement for **authors.xml** and **sources.xml** files of previous format).
 
 Question entry contains type description (**type** attribute), parameters (**params**), right (**right**) and wrong (**wrong**) answers.
 
