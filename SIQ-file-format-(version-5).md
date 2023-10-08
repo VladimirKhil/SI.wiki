@@ -8,6 +8,7 @@ File names inside archive may be encoded in URI-format (for example, file _Сн�
 * **Images**: folder for storing images
 * **Audio**: folder for storing audio
 * **Video**: folder for storing video
+* **Html**: folder for storing HTML content
 
 ## content.xml file format
 
