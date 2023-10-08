@@ -67,26 +67,4 @@ Additionally each content item has **placement** attribute which could be equal 
 * replic: this content is provided as showman replic
 * background: this content is played in the background
 
-There is also **waitForFinish** attribute (true by default) which defines should the game wait for the content to finish playing before moving on or not.
-
-## authors.xml file format
-
-File contains entries of type **Author** with fields:
-
-* **id**: unique author identifier (Guid)
-* **Name**: author name
-* **SecondName**: author second name
-* **Surname**: author surname
-* **Country**: author country
-* **City**: author city
-
-## sources.xml file format
-
-File contains entries of type **Source** with fields:
-
-* **id**: unique source identifier (Guid)
-* **Author**: source author
-* **Title**: source title
-* **Year**: source publish (record) year
-* **Publish**: source publisher (company)
-* **City**: source publisher city
+There is also **waitForFinish** attribute (true by default) which defines should the game wait for the content to finish playing before moving on or not. This attribute allow to display multiple content items on game screen.
