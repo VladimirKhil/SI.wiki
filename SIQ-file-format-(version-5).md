@@ -5,7 +5,6 @@ File names inside archive may be encoded in URI-format (for example, file _Сн�
 ## Folder and file structure inside archive
 
 * **content.xml**: main XML file which contains package description and questions text
-* **[Content_Types].xml**: auxiliary file which exists only for backward compatibility. There is no nee to use it
 * **Images**: folder for storing images
 * **Audio**: folder for storing audio
 * **Video**: folder for storing video
