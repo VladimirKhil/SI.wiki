@@ -44,7 +44,7 @@ Question entry contains type description (**type** attribute), parameters (**par
 
 **script** entry could appear in question too but it is reserved for very complex scenarios in the future.
 
-Question type is defined by a well-known or a custom name. Well-known question types are defined [here](http://vladimirkhil.com/si/qtypes).
+Question type is defined by a well-known or a custom name. Well-known question types are defined [here](https://github.com/VladimirKhil/SI/wiki/Question-types).
 
 Question parameters have name and value. For each of well-known types there is a predefined set of parameters.
 
