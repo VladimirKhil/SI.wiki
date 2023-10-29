@@ -41,19 +41,21 @@ All players make hidden stakes and all answers (by providing hidden answers) the
 
 Moving player gives question to another player (or themselves) to answer. The answerer could select question price and then plays the question.
 
-### theme parameter
+### Parameters
+
+#### theme
 
 **Type**: simple
 
 **Description**: defines a custom theme for the question. This theme overrides default question theme.
 
-### price parameter
+#### price
 
 **Type**: numberSet
 
 **Description**: defines a range of possible prices for the question. The answerer could select the question price from this range.
 
-### selectionMode parameter
+#### selectionMode
 
 **Type**: simple
 
