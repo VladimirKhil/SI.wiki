@@ -15,11 +15,11 @@ Question play consists of:
 
 **Description**: defines main question content items. There could be multiple items. By default, they are played (shown or sound) sequentially. This behavior could be altered by setting `waitForFinish` item property to `false`. In that case affected item will be played along with the next item. `waitForFinish` could be set to `false` for multiple content items so they all will be played together.
 
-## answer (optional)
+## answer
 
 **Type**: content
 
-**Description**: defines answer content items. They are played by the same rules as main question items. If question has a simple text answer, this parameter could be skipped.
+**Description**: optional parameter that defines answer content items. They are played by the same rules as main question items. If question has a simple text answer, this parameter could be skipped.
 
 # Question types
 
@@ -76,4 +76,4 @@ This question is also given to another player but it does not contain any challe
 
 ## noRisk
 
-Moving player answerers this question. Question positive price is equal to doubled nominal; question negative price is 0.
+Moving player answers this question. Question positive price is equal to doubled nominal; question negative price is 0.
