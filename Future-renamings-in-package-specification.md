@@ -2,8 +2,10 @@ Previous names will be supported for backward compatibility.
 
 # Round types
 
-`standart => table`
-`final => themeList`
+```
+standart => table
+final => themeList
+```
 
 # Question types
 
