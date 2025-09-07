@@ -18,5 +18,5 @@ noRisk => forYourself
 
 ## setPrice.mode:
 ```
-noRisk => forYourself (? debatable)
+noRisk => multiply
 ```
